@@ -1,7 +1,7 @@
 Package:                     imx-voice-tflite.git
 Version:                     1.0
 Outgoing License:            BSD-3-Clause
-License File:                LICENSE.txt
+License File:                LICENSE
 Type of Content:             source
 Description and comments:    NXP voice library base on tensorflow lite, which is used by audio-front-end
 Release Location:            https://github.com/nxp-imx/imx-voice-tflite
