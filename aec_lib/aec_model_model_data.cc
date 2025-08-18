@@ -1,3 +1,7 @@
+/* SPDX-License-Identifier: BSD-3-Clause
+ * Copyright 2025 NXP
+ **********************************************/
+
 #include <cstdint>
 
 #include "./aec_model_model_data.h"
