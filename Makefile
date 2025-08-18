@@ -16,9 +16,8 @@ AEC_LIB: | $(INSTALLDIR)
 	@echo "--- Build aec_Lib library ---"
 	make -C ./aec_lib/
 
-AEC_TEST: | $(INSTALLDIR)
+AEC_TEST: AEC_LIB | $(INSTALLDIR)
 	@echo "--- Build aec_test library ---"
-	make -C ./aec_lib/
 	make -C ./aec_test/
 
 VOICE_AEC: | $(INSTALLDIR)
