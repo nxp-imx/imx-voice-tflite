@@ -2,23 +2,23 @@
   "SPDXID": "SPDXRef-DOCUMENT",
   "spdxVersion": "SPDX-2.3",
   "creationInfo": {
-    "created": "2026-01-30T03:38:57Z",
+    "created": "2026-06-02T02:51:51Z",
     "creators": [
       "Organization: NXP"
     ],
     "licenseListVersion": "3.26"
   },
-  "name": "imx-voice-tflite-LF_6.18.2_1.0.0",
+  "name": "imx-voice-tflite-lf-6.18.20-2.0.0",
   "dataLicense": "CC0-1.0",
-  "documentNamespace": "https://nxp.com/spdx/ce31c39c-5ef9-45d0-8333-0417b8a1f21f",
+  "documentNamespace": "https://nxp.com/spdx/74b35fcd-4f77-4d98-9e31-cccd1c2e8750",
   "packages": [
     {
-      "SPDXID": "SPDXRef-package-ce31c39c-5ef9-45d0-8333-0417b8a1f21f",
+      "SPDXID": "SPDXRef-package-74b35fcd-4f77-4d98-9e31-cccd1c2e8750",
       "name": "imx-voice-tflite",
-      "versionInfo": "LF_6.18.2_1.0.0",
+      "versionInfo": "lf-6.18.20-2.0.0",
       "licenseConcluded": "BSD-3-Clause",
       "licenseDeclared": "BSD-3-Clause",
-      "downloadLocation": "https://github.com/nxp-imx/imx-voice-tflite -b lf-6.18.2-1.0.0",
+      "downloadLocation": "https://github.com/nxp-imx/imx-voice-tflite -b lf-6.18.20-2.0.0",
       "originator": "Organization: NXP",
       "supplier": "NOASSERTION",
       "externalRefs": [],
@@ -29,7 +29,7 @@
     {
       "spdxElementId": "SPDXRef-DOCUMENT",
       "relationshipType": "DESCRIBES",
-      "relatedSpdxElement": "SPDXRef-package-ce31c39c-5ef9-45d0-8333-0417b8a1f21f"
+      "relatedSpdxElement": "SPDXRef-package-74b35fcd-4f77-4d98-9e31-cccd1c2e8750"
     }
   ]
 }
