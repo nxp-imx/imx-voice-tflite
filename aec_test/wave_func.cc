@@ -50,6 +50,13 @@ int header_parser(FILE *src, struct waveheader *waveheader)
 	}
 	/* fmt chunk size */
 	ret = fread(&format_size, 4, 1, src);
+	if (ret != 1) return -1;
+
+	/* Validate format_size to prevent stack overflow */
+	if (format_size != 16 && format_size != 18 && format_size != 40) {
+		printf("Invalid format size %d\n", format_size);
+		return -1;
+	}
 
 	fseek(src, -8, SEEK_CUR);
 	ret = fread(&header[12], 1, format_size + 8, src);
