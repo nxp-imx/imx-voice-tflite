@@ -2,23 +2,23 @@
   "SPDXID": "SPDXRef-DOCUMENT",
   "spdxVersion": "SPDX-2.3",
   "creationInfo": {
-    "created": "2026-06-02T02:51:51Z",
+    "created": "2026-11-15T12:44:39Z",
     "creators": [
       "Organization: NXP"
     ],
-    "licenseListVersion": "3.26"
+    "licenseListVersion": "3.28"
   },
-  "name": "imx-voice-tflite-lf-6.18.20-2.0.0",
+  "name": "imx-voice-tflite-lf-6.18.54-2.2.0",
   "dataLicense": "CC0-1.0",
-  "documentNamespace": "https://nxp.com/spdx/74b35fcd-4f77-4d98-9e31-cccd1c2e8750",
+  "documentNamespace": "https://nxp.com/spdx/e6eb95d6-6cf0-48da-8f6b-48da38160d7d",
   "packages": [
     {
-      "SPDXID": "SPDXRef-package-74b35fcd-4f77-4d98-9e31-cccd1c2e8750",
+      "SPDXID": "SPDXRef-package-e6eb95d6-6cf0-48da-8f6b-48da38160d7d",
       "name": "imx-voice-tflite",
-      "versionInfo": "lf-6.18.20-2.0.0",
+      "versionInfo": "lf-6.18.54-2.2.0",
       "licenseConcluded": "BSD-3-Clause",
       "licenseDeclared": "BSD-3-Clause",
-      "downloadLocation": "https://github.com/nxp-imx/imx-voice-tflite -b lf-6.18.20-2.0.0",
+      "downloadLocation": "https://github.com/nxp-imx/imx-voice-tflite -b lf-6.18.54-2.2.0",
       "originator": "Organization: NXP",
       "supplier": "NOASSERTION",
       "externalRefs": [],
@@ -29,7 +29,7 @@
     {
       "spdxElementId": "SPDXRef-DOCUMENT",
       "relationshipType": "DESCRIBES",
-      "relatedSpdxElement": "SPDXRef-package-74b35fcd-4f77-4d98-9e31-cccd1c2e8750"
+      "relatedSpdxElement": "SPDXRef-package-e6eb95d6-6cf0-48da-8f6b-48da38160d7d"
     }
   ]
 }
